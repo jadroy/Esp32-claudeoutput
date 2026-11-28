@@ -1,6 +1,6 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-11-28T09:33:46-08:00",
+  "generated_at": "2026-11-28T15:41:37-08:00",
   "headlines": [
     {
       "source": "SF Standard",
@@ -9,13 +9,13 @@
     },
     {
       "source": "NPR",
-      "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart"
+      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york"
     },
     {
       "source": "BBC",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
@@ -25,8 +25,8 @@
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
-  "source": "weather",
-  "text": "high 61, low 51. best outside window: 9am to 12am",
-  "valid_until_epoch": 1795916026,
+  "source": "fallback",
+  "text": "",
+  "valid_until_epoch": 1795938097,
   "version": 1
 }
