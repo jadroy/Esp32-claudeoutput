@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-11-28T15:41:37-08:00",
+  "generated_at": "2026-11-28T23:29:41-08:00",
   "headlines": [
+    {
+      "source": "SF Standard",
+      "title": "SFPD vehicle was answering a purse-snatch call when it crashed into the Sycamore",
+      "url": "https://sfstandard.com/2026/11/28/sfpd-suv-sycamore-crash-purse-snatch-lucca-ravioli/"
+    },
+    {
+      "source": "NPR",
+      "title": "Beach Boys co-founder Mike Love dies aged 85",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
+    },
+    {
+      "source": "BBC",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "SF Standard",
       "title": "Korean comfort food completes the lineup at San Francisco's best food hall",
       "url": "https://sfstandard.com/2026/11/28/boda-mess-hall-presidio-korean-open/"
-    },
-    {
-      "source": "NPR",
-      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york"
-    },
-    {
-      "source": "BBC",
-      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "SF Standard",
-      "title": "The tiny point guard who showed Steph Curry the way to the NBA",
-      "url": "https://sfstandard.com/2026/11/28/steph-curry-muggsy-bogues-golden-state-warriors/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
-  "source": "fallback",
-  "text": "",
-  "valid_until_epoch": 1795938097,
+  "source": "weather",
+  "text": "ingleside: high 61, low 51. no weather drama scheduled.",
+  "valid_until_epoch": 1795966181,
   "version": 1
 }
