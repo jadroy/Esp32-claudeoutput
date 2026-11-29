@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-11-28T23:29:41-08:00",
+  "generated_at": "2026-11-29T09:53:14-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "SFPD vehicle was answering a purse-snatch call when it crashed into the Sycamore",
-      "url": "https://sfstandard.com/2026/11/28/sfpd-suv-sycamore-crash-purse-snatch-lucca-ravioli/"
+      "title": "The great wall of Berkeley: How zoning law keeps wealthy liberals in and renters out",
+      "url": "https://sfstandard.com/2026/11/29/great-wall-berkeley-zoning-law-keeps-wealthy-liberals-renters/"
     },
     {
       "source": "NPR",
-      "title": "Beach Boys co-founder Mike Love dies aged 85",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
+      "title": "College Board says hackers likely used AI to access student accounts",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
     },
     {
       "source": "BBC",
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+      "title": "Man charged with 16-year-old girl's murder",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Korean comfort food completes the lineup at San Francisco's best food hall",
-      "url": "https://sfstandard.com/2026/11/28/boda-mess-hall-presidio-korean-open/"
+      "title": "How AI could end humanity: Eight scenarios for the apocalypse",
+      "url": "https://sfstandard.com/2026/11/29/ai-apocalypse-scenarios-humanity/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "ingleside: high 61, low 51. no weather drama scheduled.",
-  "valid_until_epoch": 1795966181,
+  "text": "rain starts around 2pm. best walk window: 9am to 1pm",
+  "valid_until_epoch": 1796003594,
   "version": 1
 }
