@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-11-29T16:18:55-08:00",
+  "generated_at": "2026-11-30T05:44:18-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "What killed Bambi? Golden Gate Park bison's death remains a mystery",
-      "url": "https://sfstandard.com/2026/11/29/golden-gate-park-bison-bambi-death-necropsy/"
+      "title": "'The moments we live for': Inside the 49ers' first 9-sack game in 37 years",
+      "url": "https://sfstandard.com/2026/11/29/49ers-sack-record-nick-bosa-deforest-buckner/"
     },
     {
       "source": "NPR",
-      "title": "Voters in Spain cast ballots in hotly contested elections",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections"
+      "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy"
     },
     {
       "source": "BBC",
-      "title": "DWP deploys extra staff with services still offline after cyber attack",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
+      "title": "Watch: Spain's far right eyeing role in power for first time in 51 years",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "The great wall of Berkeley: How zoning law keeps wealthy liberals in and renters out",
-      "url": "https://sfstandard.com/2026/11/29/great-wall-berkeley-zoning-law-keeps-wealthy-liberals-renters/"
+      "title": "Kawakami: 'This is real, let's party' - Mac Jones is an all-time QB2 once again",
+      "url": "https://sfstandard.com/2026/11/29/mac-jones-49ers-backup-qb-wins/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain becomes likely around 4pm. umbrella day.",
-  "valid_until_epoch": 1796026735,
+  "text": "rain starts around 11pm. best walk window: 5am to 10pm",
+  "valid_until_epoch": 1796075058,
   "version": 1
 }
