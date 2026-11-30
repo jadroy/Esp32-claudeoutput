@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-11-29T09:53:14-08:00",
+  "generated_at": "2026-11-29T16:18:55-08:00",
   "headlines": [
+    {
+      "source": "SF Standard",
+      "title": "What killed Bambi? Golden Gate Park bison's death remains a mystery",
+      "url": "https://sfstandard.com/2026/11/29/golden-gate-park-bison-bambi-death-necropsy/"
+    },
+    {
+      "source": "NPR",
+      "title": "Voters in Spain cast ballots in hotly contested elections",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections"
+    },
+    {
+      "source": "BBC",
+      "title": "DWP deploys extra staff with services still offline after cyber attack",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "SF Standard",
       "title": "The great wall of Berkeley: How zoning law keeps wealthy liberals in and renters out",
       "url": "https://sfstandard.com/2026/11/29/great-wall-berkeley-zoning-law-keeps-wealthy-liberals-renters/"
-    },
-    {
-      "source": "NPR",
-      "title": "College Board says hackers likely used AI to access student accounts",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
-    },
-    {
-      "source": "BBC",
-      "title": "Man charged with 16-year-old girl's murder",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "SF Standard",
-      "title": "How AI could end humanity: Eight scenarios for the apocalypse",
-      "url": "https://sfstandard.com/2026/11/29/ai-apocalypse-scenarios-humanity/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain starts around 2pm. best walk window: 9am to 1pm",
-  "valid_until_epoch": 1796003594,
+  "text": "rain becomes likely around 4pm. umbrella day.",
+  "valid_until_epoch": 1796026735,
   "version": 1
 }
