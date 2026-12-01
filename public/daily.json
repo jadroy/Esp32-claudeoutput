@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-11-30T05:44:18-08:00",
+  "generated_at": "2026-11-30T21:47:44-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "'The moments we live for': Inside the 49ers' first 9-sack game in 37 years",
-      "url": "https://sfstandard.com/2026/11/29/49ers-sack-record-nick-bosa-deforest-buckner/"
+      "title": "'I am not a moderate': Scott Wiener gears up for his national debut",
+      "url": "https://sfstandard.com/2026/11/30/i-moderate-scott-wiener-gears-national-debut/"
     },
     {
       "source": "NPR",
-      "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy"
+      "title": "North Korea's Kim Jong Un heads to China for first state visit",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
     },
     {
       "source": "BBC",
-      "title": "Watch: Spain's far right eyeing role in power for first time in 51 years",
-      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+      "title": "US judge pauses Fort Hood attacker's planned execution",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Kawakami: 'This is real, let's party' - Mac Jones is an all-time QB2 once again",
-      "url": "https://sfstandard.com/2026/11/29/mac-jones-49ers-backup-qb-wins/"
+      "title": "Scott Wiener on AI, housing, and his plans for Congress",
+      "url": "https://sfstandard.com/pacific-standard-time/2026/11/30/scott-wiener-plans-for-congress/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain starts around 11pm. best walk window: 5am to 10pm",
-  "valid_until_epoch": 1796075058,
+  "text": "rain becomes likely around 11pm. umbrella day.",
+  "valid_until_epoch": 1796132864,
   "version": 1
 }
