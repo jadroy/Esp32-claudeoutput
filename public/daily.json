@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-11-30T21:47:44-08:00",
+  "generated_at": "2026-12-01T18:35:34-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "'I am not a moderate': Scott Wiener gears up for his national debut",
-      "url": "https://sfstandard.com/2026/11/30/i-moderate-scott-wiener-gears-national-debut/"
+      "title": "'This is our show today': Stud Alley arrests called excessive, violent in new report",
+      "url": "https://sfstandard.com/2026/12/01/stud-alley-arrests-called-excessive-violent-new-report/"
     },
     {
       "source": "NPR",
-      "title": "North Korea's Kim Jong Un heads to China for first state visit",
-      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+      "title": "FAA head details causes behind November national ground stop",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control"
     },
     {
       "source": "BBC",
-      "title": "US judge pauses Fort Hood attacker's planned execution",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+      "title": "Channel 4 drops Huw Edwards documentary after backlash",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Scott Wiener on AI, housing, and his plans for Congress",
-      "url": "https://sfstandard.com/pacific-standard-time/2026/11/30/scott-wiener-plans-for-congress/"
+      "title": "Spin ends San Francisco scooter operations, plans to exit California",
+      "url": "https://sfstandard.com/2026/12/01/spin-ends-san-francisco-scooter-operations-plans-exit-california/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain becomes likely around 11pm. umbrella day.",
-  "valid_until_epoch": 1796132864,
+  "text": "high 60, low 51. best outside window: 6pm to 12am",
+  "valid_until_epoch": 1796207734,
   "version": 1
 }
