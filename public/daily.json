@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-01T18:35:34-08:00",
+  "generated_at": "2026-12-02T18:21:15-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "'This is our show today': Stud Alley arrests called excessive, violent in new report",
-      "url": "https://sfstandard.com/2026/12/01/stud-alley-arrests-called-excessive-violent-new-report/"
+      "title": "The anatomy of a poster: Inside Warriors guard Brandon Williams' shocking jam",
+      "url": "https://sfstandard.com/2026/12/02/brandon-williams-warriors-poster-dunk/"
     },
     {
       "source": "NPR",
-      "title": "FAA head details causes behind November national ground stop",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control"
+      "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
     },
     {
       "source": "BBC",
-      "title": "Channel 4 drops Huw Edwards documentary after backlash",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss"
+      "title": "Duke and Duchess of Sussex denied extra police protection",
+      "url": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Spin ends San Francisco scooter operations, plans to exit California",
-      "url": "https://sfstandard.com/2026/12/01/spin-ends-san-francisco-scooter-operations-plans-exit-california/"
+      "title": "The best events in SF, from vintage markets and tree lightings to Hanukkah celebrations",
+      "url": "https://sfstandard.com/2026/12/02/best-events-sf-vintage-markets-tree-lightings-hanukkah-celebrations/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "high 60, low 51. best outside window: 6pm to 12am",
-  "valid_until_epoch": 1796207734,
+  "text": "high 61, low 51. best outside window: 6pm to 12am",
+  "valid_until_epoch": 1796293275,
   "version": 1
 }
