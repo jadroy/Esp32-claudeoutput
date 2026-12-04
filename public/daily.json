@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-04T06:53:04-08:00",
+  "generated_at": "2026-12-04T14:30:52-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "They claim guests burned down their idyllic cabin. Now they're suing Airbnb",
-      "url": "https://sfstandard.com/2026/12/04/claim-guests-burned-their-idyllic-cabin-now-re-suing-airbnb/"
+      "title": "Your 2026 in San Francisco, wrapped",
+      "url": "https://sfstandard.com/2026/12/04/your-2026-san-francisco-wrapped/"
     },
     {
       "source": "NPR",
-      "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission"
+      "title": "Federal court allows Kennedy Center's main building to close for renovations",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations"
     },
     {
       "source": "BBC",
-      "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss"
+      "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+      "url": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "The New Standard: These are the forces and figures changing San Francisco",
-      "url": "https://sfstandard.com/culture/the-new-standard-2026/"
+      "title": "The Oakland Roots soccer club is folding",
+      "url": "https://sfstandard.com/2026/12/04/oakland-roots-soccer-folding-operations/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 46 to 56. warmest: 1pm to 4pm",
-  "valid_until_epoch": 1796424784,
+  "text": "today stays cool: 46 to 58. warmest: 2pm to 4pm",
+  "valid_until_epoch": 1796452252,
   "version": 1
 }
