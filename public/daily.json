@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-03T20:19:35-08:00",
+  "generated_at": "2026-12-04T06:53:04-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "'We were not in love, sir': 5 awkward moments from Jensen Huang's hearing",
-      "url": "https://sfstandard.com/2026/12/03/5-awkward-moments-jensen-huang-hearing/"
+      "title": "They claim guests burned down their idyllic cabin. Now they're suing Airbnb",
+      "url": "https://sfstandard.com/2026/12/04/claim-guests-burned-their-idyllic-cabin-now-re-suing-airbnb/"
     },
     {
       "source": "NPR",
-      "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs"
+      "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission"
     },
     {
       "source": "BBC",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+      "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "'Section 415' podcast: What we learned about the Giants before the MLB lockout",
-      "url": "https://sfstandard.com/section-415/2026/12/03/section-415-podcast-learned-giants-mlb-lockout/"
+      "title": "The New Standard: These are the forces and figures changing San Francisco",
+      "url": "https://sfstandard.com/culture/the-new-standard-2026/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
-  "source": "fallback",
-  "text": "",
-  "valid_until_epoch": 1796386775,
+  "source": "weather",
+  "text": "today stays cool: 46 to 56. warmest: 1pm to 4pm",
+  "valid_until_epoch": 1796424784,
   "version": 1
 }
