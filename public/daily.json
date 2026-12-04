@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-02T18:21:15-08:00",
+  "generated_at": "2026-12-03T20:19:35-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "The anatomy of a poster: Inside Warriors guard Brandon Williams' shocking jam",
-      "url": "https://sfstandard.com/2026/12/02/brandon-williams-warriors-poster-dunk/"
+      "title": "'We were not in love, sir': 5 awkward moments from Jensen Huang's hearing",
+      "url": "https://sfstandard.com/2026/12/03/5-awkward-moments-jensen-huang-hearing/"
     },
     {
       "source": "NPR",
-      "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
+      "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs"
     },
     {
       "source": "BBC",
-      "title": "Duke and Duchess of Sussex denied extra police protection",
-      "url": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss"
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "The best events in SF, from vintage markets and tree lightings to Hanukkah celebrations",
-      "url": "https://sfstandard.com/2026/12/02/best-events-sf-vintage-markets-tree-lightings-hanukkah-celebrations/"
+      "title": "'Section 415' podcast: What we learned about the Giants before the MLB lockout",
+      "url": "https://sfstandard.com/section-415/2026/12/03/section-415-podcast-learned-giants-mlb-lockout/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
-  "source": "weather",
-  "text": "high 61, low 51. best outside window: 6pm to 12am",
-  "valid_until_epoch": 1796293275,
+  "source": "fallback",
+  "text": "",
+  "valid_until_epoch": 1796386775,
   "version": 1
 }
