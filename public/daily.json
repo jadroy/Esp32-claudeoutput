@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-04T23:49:32-08:00",
+  "generated_at": "2026-12-05T10:01:18-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "'Conclusive proof': This might be the slam-dunk case of Lurie's missing texts",
-      "url": "https://sfstandard.com/2026/12/04/power-play-slam-dunk-case-lurie-s-missing-texts/"
+      "title": "Someone is poisoning Tahoe's trees. Locals know exactly who they blame",
+      "url": "https://sfstandard.com/2026/12/05/someone-poisoning-tahoe-s-trees-locals-know-exactly-who-blame/"
     },
     {
       "source": "NPR",
-      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-      "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
+      "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast"
     },
     {
       "source": "BBC",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "SFPD promised rape case reforms. Its official watchdog is sitting on the sidelines",
-      "url": "https://sfstandard.com/2026/12/04/police-commission-sfpd-rape-cases-seual-assault-reform/"
+      "title": "What to do when Zendaya shops at your flea market stand",
+      "url": "https://sfstandard.com/2026/12/05/do-zendaya-shops-your-flea-market-stand/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 45 to 58. warmest: 11pm to 12am",
-  "valid_until_epoch": 1796485772,
+  "text": "today stays cool: 42 to 57. warmest: 12pm to 4pm",
+  "valid_until_epoch": 1796522478,
   "version": 1
 }
