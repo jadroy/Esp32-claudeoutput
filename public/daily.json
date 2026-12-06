@@ -1,6 +1,6 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-05T10:01:18-08:00",
+  "generated_at": "2026-12-05T16:07:28-08:00",
   "headlines": [
     {
       "source": "SF Standard",
@@ -9,13 +9,13 @@
     },
     {
       "source": "NPR",
-      "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast"
+      "title": "Young Nigerians going off campus and getting online as social media industry booms",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms"
     },
     {
       "source": "BBC",
-      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
@@ -26,7 +26,7 @@
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 42 to 57. warmest: 12pm to 4pm",
-  "valid_until_epoch": 1796522478,
+  "text": "today stays cool: 42 to 57. warmest: 4pm to 5pm",
+  "valid_until_epoch": 1796544448,
   "version": 1
 }
