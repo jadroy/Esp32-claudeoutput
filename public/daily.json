@@ -1,6 +1,6 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-05T16:07:28-08:00",
+  "generated_at": "2026-12-05T23:37:03-08:00",
   "headlines": [
     {
       "source": "SF Standard",
@@ -9,8 +9,8 @@
     },
     {
       "source": "NPR",
-      "title": "Young Nigerians going off campus and getting online as social media industry booms",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms"
+      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change"
     },
     {
       "source": "BBC",
@@ -26,7 +26,7 @@
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 42 to 57. warmest: 4pm to 5pm",
-  "valid_until_epoch": 1796544448,
+  "text": "today stays cool: 42 to 57. warmest: 11pm to 12am",
+  "valid_until_epoch": 1796571423,
   "version": 1
 }
