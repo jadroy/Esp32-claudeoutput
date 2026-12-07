@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-07T00:30:54-08:00",
+  "generated_at": "2026-12-07T14:53:57-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "'He's the MVP': How Brock Purdy pulled off the wildest weekend of his 49ers career",
-      "url": "https://sfstandard.com/2026/12/06/brock-purdy-49ers-quarterback-jenna-daughter-birth/"
+      "title": "California wants to put a speed limit on AI that builds smarter versions of itself",
+      "url": "https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/"
     },
     {
       "source": "NPR",
-      "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit"
+      "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
     },
     {
       "source": "BBC",
-      "title": "Hospital bosses given one month to draw up plans to end corridor care",
-      "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
+      "title": "UK social media ban for under-16s to start on 26 May",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Bruce Bochy, Dusty Baker, and the truth Giants fans knew long before the Hall of Fame did",
-      "url": "https://sfstandard.com/2026/12/06/bruce-bochy-dusty-baker-hall-of-fame-giants/"
+      "title": "Lurie pitches the 49ers on a San Francisco homecoming with a new training facility",
+      "url": "https://sfstandard.com/2026/12/07/lurie-pitches-49ers-san-francisco-homecoming-its-new-training-facility/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 42 to 57. warmest: 12pm to 4pm",
-  "valid_until_epoch": 1796661054,
+  "text": "today stays cool: 40 to 57. warmest: 2pm to 5pm",
+  "valid_until_epoch": 1796712837,
   "version": 1
 }
