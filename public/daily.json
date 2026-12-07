@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-06T09:53:55-08:00",
+  "generated_at": "2026-12-06T16:15:39-08:00",
   "headlines": [
+    {
+      "source": "SF Standard",
+      "title": "The 11-1 49ers: Brock Purdy flies in, throws four TDs, and puts the NFC West within reach",
+      "url": "https://sfstandard.com/2026/12/06/brock-purdy-49ers-win-nfc-west-title-hopes/"
+    },
+    {
+      "source": "NPR",
+      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+    },
+    {
+      "source": "BBC",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "SF Standard",
       "title": "'I had tears in my eyes': Inside the night the Bay Area roared for pro women's hockey",
       "url": "https://sfstandard.com/2026/12/06/san-jose-sea-lions-first-pwhl-game/"
-    },
-    {
-      "source": "NPR",
-      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
-    },
-    {
-      "source": "BBC",
-      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "SF Standard",
-      "title": "The best kid-friendly restaurants in San Francisco, according to a panel of pros",
-      "url": "https://sfstandard.com/food-drink/best-restaurants-kids-san-francisco/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 41 to 52. warmest: 12pm to 5pm",
-  "valid_until_epoch": 1796608435,
+  "text": "today stays cool: 41 to 53. warmest: 4pm to 5pm",
+  "valid_until_epoch": 1796631339,
   "version": 1
 }
