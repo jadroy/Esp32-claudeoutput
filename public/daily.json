@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-08T02:56:55-08:00",
+  "generated_at": "2026-12-08T15:34:36-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "California wants to put a speed limit on AI that builds smarter versions of itself",
-      "url": "https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/"
+      "title": "'Section 415': Steph Curry's brilliance reminds the Warriors they can't settle",
+      "url": "https://sfstandard.com/section-415/2026/12/08/steph-curry-warriors-nba-podcast/"
     },
     {
       "source": "NPR",
-      "title": "A Supreme Court case tests the limits of a state's power over voter registration",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican"
+      "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
     },
     {
       "source": "BBC",
-      "title": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
-      "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss"
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Lurie pitches the 49ers on a San Francisco homecoming with a new training facility",
-      "url": "https://sfstandard.com/2026/12/07/lurie-pitches-49ers-san-francisco-homecoming-its-new-training-facility/"
+      "title": "A very serious investigation into the sloppification of SF's big holiday lights display",
+      "url": "https://sfstandard.com/2026/12/08/sf-lets-glow-holiday-lights-ai-slop/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "high 60, low 42. best outside window: 10am to 7pm",
-  "valid_until_epoch": 1796756215,
+  "text": "today stays cool: 41 to 58. warmest: 3pm to 4pm",
+  "valid_until_epoch": 1796801676,
   "version": 1
 }
