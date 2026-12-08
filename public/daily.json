@@ -1,6 +1,6 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-07T14:53:57-08:00",
+  "generated_at": "2026-12-08T02:56:55-08:00",
   "headlines": [
     {
       "source": "SF Standard",
@@ -9,13 +9,13 @@
     },
     {
       "source": "NPR",
-      "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
+      "title": "A Supreme Court case tests the limits of a state's power over voter registration",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican"
     },
     {
       "source": "BBC",
-      "title": "UK social media ban for under-16s to start on 26 May",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+      "title": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
+      "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
@@ -26,7 +26,7 @@
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 40 to 57. warmest: 2pm to 5pm",
-  "valid_until_epoch": 1796712837,
+  "text": "high 60, low 42. best outside window: 10am to 7pm",
+  "valid_until_epoch": 1796756215,
   "version": 1
 }
