@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-08T15:34:36-08:00",
+  "generated_at": "2026-12-09T03:26:47-08:00",
   "headlines": [
+    {
+      "source": "SF Standard",
+      "title": "Private cars back on Market Street? Top Lurie official floated it, sources say",
+      "url": "https://sfstandard.com/2026/12/08/san-francisco-market-street-private-cars-daniel-lurie/"
+    },
+    {
+      "source": "NPR",
+      "title": "As prices for new drugs soar, patients face tough choices",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices"
+    },
+    {
+      "source": "BBC",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "SF Standard",
       "title": "'Section 415': Steph Curry's brilliance reminds the Warriors they can't settle",
       "url": "https://sfstandard.com/section-415/2026/12/08/steph-curry-warriors-nba-podcast/"
-    },
-    {
-      "source": "NPR",
-      "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
-    },
-    {
-      "source": "BBC",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "SF Standard",
-      "title": "A very serious investigation into the sloppification of SF's big holiday lights display",
-      "url": "https://sfstandard.com/2026/12/08/sf-lets-glow-holiday-lights-ai-slop/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 41 to 58. warmest: 3pm to 4pm",
-  "valid_until_epoch": 1796801676,
+  "text": "today stays cool: 41 to 56. warmest: 12pm to 4pm",
+  "valid_until_epoch": 1796844407,
   "version": 1
 }
