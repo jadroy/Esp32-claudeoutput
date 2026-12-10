@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-09T03:26:47-08:00",
+  "generated_at": "2026-12-09T19:04:22-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Private cars back on Market Street? Top Lurie official floated it, sources say",
-      "url": "https://sfstandard.com/2026/12/08/san-francisco-market-street-private-cars-daniel-lurie/"
+      "title": "Ex-SF department head Kate Sofis disputes spending, grant allegations",
+      "url": "https://sfstandard.com/2026/12/09/san-francisco-kate-sofis-war-memorial-investigation/"
     },
     {
       "source": "NPR",
-      "title": "As prices for new drugs soar, patients face tough choices",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices"
+      "title": "House passes bill that would ban lawmakers from buying stocks",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
     },
     {
       "source": "BBC",
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+      "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
+      "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "'Section 415': Steph Curry's brilliance reminds the Warriors they can't settle",
-      "url": "https://sfstandard.com/section-415/2026/12/08/steph-curry-warriors-nba-podcast/"
+      "title": "Special vote for Scott Wiener's seat sets up busy election calendar for 2027",
+      "url": "https://sfstandard.com/2026/12/09/power-play-2027-elections-explained/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 41 to 56. warmest: 12pm to 4pm",
-  "valid_until_epoch": 1796844407,
+  "text": "today stays cool: 43 to 57. warmest: 7pm to 12am",
+  "valid_until_epoch": 1796900662,
   "version": 1
 }
