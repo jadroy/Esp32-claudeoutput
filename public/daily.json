@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-09T19:04:22-08:00",
+  "generated_at": "2026-12-10T10:15:39-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Ex-SF department head Kate Sofis disputes spending, grant allegations",
-      "url": "https://sfstandard.com/2026/12/09/san-francisco-kate-sofis-war-memorial-investigation/"
+      "title": "The McKinsey Mafia: How Lurie brought the consultant class to City Hall",
+      "url": "https://sfstandard.com/2026/12/10/san-francisco-mckinsey-daniel-lurie-city-hall/"
     },
     {
       "source": "NPR",
-      "title": "House passes bill that would ban lawmakers from buying stocks",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
+      "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity"
     },
     {
       "source": "BBC",
-      "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
-      "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
+      "title": "TV presenter Eamonn Holmes dies aged 67",
+      "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Special vote for Scott Wiener's seat sets up busy election calendar for 2027",
-      "url": "https://sfstandard.com/2026/12/09/power-play-2027-elections-explained/"
+      "title": "San Francisco's Mexican food scene has never been more exciting",
+      "url": "https://sfstandard.com/2026/12/10/sf-mexican-food-scene/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 43 to 57. warmest: 7pm to 12am",
-  "valid_until_epoch": 1796900662,
+  "text": "today stays cool: 41 to 54. warmest: 2pm to 8pm",
+  "valid_until_epoch": 1796955339,
   "version": 1
 }
