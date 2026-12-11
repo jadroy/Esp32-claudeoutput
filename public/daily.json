@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-10T10:15:39-08:00",
+  "generated_at": "2026-12-11T01:16:35-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "The McKinsey Mafia: How Lurie brought the consultant class to City Hall",
-      "url": "https://sfstandard.com/2026/12/10/san-francisco-mckinsey-daniel-lurie-city-hall/"
+      "title": "SF waives builder fees for Muni and childcare. Backers say the small fix is worth it",
+      "url": "https://sfstandard.com/2026/12/10/sherrill-impact-fees-housing-development/"
     },
     {
       "source": "NPR",
-      "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity"
+      "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham"
     },
     {
       "source": "BBC",
-      "title": "TV presenter Eamonn Holmes dies aged 67",
-      "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss"
+      "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+      "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "San Francisco's Mexican food scene has never been more exciting",
-      "url": "https://sfstandard.com/2026/12/10/sf-mexican-food-scene/"
+      "title": "Why 2027 will be a defining year for women's sports in the Bay Area",
+      "url": "https://sfstandard.com/section-415/2026/12/10/2027-will-defining-year-women-s-sports-bay-area/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 41 to 54. warmest: 2pm to 8pm",
-  "valid_until_epoch": 1796955339,
+  "text": "today stays cool: 43 to 54. warmest: 12pm to 5pm",
+  "valid_until_epoch": 1797009395,
   "version": 1
 }
