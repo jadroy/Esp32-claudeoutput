@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-11T18:35:53-08:00",
+  "generated_at": "2026-12-12T10:16:57-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "His case led to Chesa Boudin's ouster. He was just sentenced to 21 years in prison",
-      "url": "https://sfstandard.com/2026/12/11/case-led-chesa-boudin-s-ouster-just-sentenced-21-years-prison/"
+      "title": "Everyone is quitting their AI job and posting about it",
+      "url": "https://sfstandard.com/2026/12/12/ai-resignations-viral-posts/"
     },
     {
       "source": "NPR",
-      "title": "What we know about the Milwaukee Islamic center shooting",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
     },
     {
       "source": "BBC",
-      "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-      "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "url": "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "SF parents want a Mandarin immersion school. Nobody wants to give up their campus for it",
-      "url": "https://sfstandard.com/2026/12/11/sf-parents-want-mandarin-immersion-school-nobody-wants-give-their-campus/"
+      "title": "In New York, tech holiday parties are a scandal. Here they're business as usual",
+      "url": "https://sfstandard.com/2026/12/12/new-york-tech-holiday-parties-scandal-re-business-as-usual/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
-  "source": "weather",
-  "text": "today stays cool: 43 to 55. warmest: 6pm to 9pm",
-  "valid_until_epoch": 1797071753,
+  "source": "air-quality",
+  "text": "air quality is unusually good (30). open the windows.",
+  "valid_until_epoch": 1797128217,
   "version": 1
 }
