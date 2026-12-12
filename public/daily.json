@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-11T01:16:35-08:00",
+  "generated_at": "2026-12-11T18:35:53-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "SF waives builder fees for Muni and childcare. Backers say the small fix is worth it",
-      "url": "https://sfstandard.com/2026/12/10/sherrill-impact-fees-housing-development/"
+      "title": "His case led to Chesa Boudin's ouster. He was just sentenced to 21 years in prison",
+      "url": "https://sfstandard.com/2026/12/11/case-led-chesa-boudin-s-ouster-just-sentenced-21-years-prison/"
     },
     {
       "source": "NPR",
-      "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham"
+      "title": "What we know about the Milwaukee Islamic center shooting",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
     },
     {
       "source": "BBC",
-      "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
-      "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss"
+      "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+      "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Why 2027 will be a defining year for women's sports in the Bay Area",
-      "url": "https://sfstandard.com/section-415/2026/12/10/2027-will-defining-year-women-s-sports-bay-area/"
+      "title": "SF parents want a Mandarin immersion school. Nobody wants to give up their campus for it",
+      "url": "https://sfstandard.com/2026/12/11/sf-parents-want-mandarin-immersion-school-nobody-wants-give-their-campus/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 43 to 54. warmest: 12pm to 5pm",
-  "valid_until_epoch": 1797009395,
+  "text": "today stays cool: 43 to 55. warmest: 6pm to 9pm",
+  "valid_until_epoch": 1797071753,
   "version": 1
 }
