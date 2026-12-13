@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-12T10:16:57-08:00",
+  "generated_at": "2026-12-12T23:36:48-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Everyone is quitting their AI job and posting about it",
-      "url": "https://sfstandard.com/2026/12/12/ai-resignations-viral-posts/"
+      "title": "Second victim dies after Haight-Ashbury stabbing, fire, and police shooting",
+      "url": "https://sfstandard.com/2026/12/12/second-victim-dies-haight-ashbury-stabbing-fire-police-shooting/"
     },
     {
       "source": "NPR",
-      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+      "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+      "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman"
     },
     {
       "source": "BBC",
-      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-      "url": "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss"
+      "title": "Buckingham Palace warning over Andrew bankers' North Korea links",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "In New York, tech holiday parties are a scandal. Here they're business as usual",
-      "url": "https://sfstandard.com/2026/12/12/new-york-tech-holiday-parties-scandal-re-business-as-usual/"
+      "title": "Lowell High paraeducator identified as woman killed by off-duty border officer in Sunset",
+      "url": "https://sfstandard.com/2026/12/12/olivia-kim-quinn-lowell-high-cbp-officer-shooting-sunset/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "air-quality",
-  "text": "air quality is unusually good (30). open the windows.",
-  "valid_until_epoch": 1797128217,
+  "text": "air quality is unusually good (29). open the windows.",
+  "valid_until_epoch": 1797176208,
   "version": 1
 }
