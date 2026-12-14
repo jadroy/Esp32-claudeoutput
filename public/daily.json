@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-12T23:36:48-08:00",
+  "generated_at": "2026-12-13T16:56:13-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Second victim dies after Haight-Ashbury stabbing, fire, and police shooting",
-      "url": "https://sfstandard.com/2026/12/12/second-victim-dies-haight-ashbury-stabbing-fire-police-shooting/"
+      "title": "49ers clinch NFC West: How Brock Purdy and a stacked offense toppled the Rams",
+      "url": "https://sfstandard.com/2026/12/13/49ers-clinch-nfc-west-brock-purdy-offense-rams/"
     },
     {
       "source": "NPR",
-      "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
-      "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman"
+      "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india"
     },
     {
       "source": "BBC",
-      "title": "Buckingham Palace warning over Andrew bankers' North Korea links",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss"
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Lowell High paraeducator identified as woman killed by off-duty border officer in Sunset",
-      "url": "https://sfstandard.com/2026/12/12/olivia-kim-quinn-lowell-high-cbp-officer-shooting-sunset/"
+      "title": "Jensen Huang's scandal turned a $178 sweater into a $2,500 eBay listing",
+      "url": "https://sfstandard.com/2026/12/13/jensen-huang-holiday-merch/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
-  "source": "air-quality",
-  "text": "air quality is unusually good (29). open the windows.",
-  "valid_until_epoch": 1797176208,
+  "source": "weather",
+  "text": "today stays cool: 37 to 58. warmest: 4pm to 5pm",
+  "valid_until_epoch": 1797238573,
   "version": 1
 }
