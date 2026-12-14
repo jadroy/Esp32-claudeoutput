@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-13T16:56:13-08:00",
+  "generated_at": "2026-12-14T11:20:02-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "49ers clinch NFC West: How Brock Purdy and a stacked offense toppled the Rams",
-      "url": "https://sfstandard.com/2026/12/13/49ers-clinch-nfc-west-brock-purdy-offense-rams/"
+      "title": "Tech spent millions courting Xavier Becerra. Now comes the AI fight",
+      "url": "https://sfstandard.com/2026/12/14/tech-spent-millions-courting-xavier-becerra-now-comes-ai-fight/"
     },
     {
       "source": "NPR",
-      "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india"
+      "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
     },
     {
       "source": "BBC",
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+      "title": "'We've lived the same stories,' Gisele Pelicot tells Joanne Young as they meet for the first time",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Jensen Huang's scandal turned a $178 sweater into a $2,500 eBay listing",
-      "url": "https://sfstandard.com/2026/12/13/jensen-huang-holiday-merch/"
+      "title": "A slow-motion eviction? SF sues landlord who boarded up the only elevator",
+      "url": "https://sfstandard.com/2026/12/14/sf-city-attorney-sues-landlord-boarded-up-elevator-1086-post/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 37 to 58. warmest: 4pm to 5pm",
-  "valid_until_epoch": 1797238573,
+  "text": "high 60, low 41. best outside window: 11am to 8pm",
+  "valid_until_epoch": 1797304802,
   "version": 1
 }
