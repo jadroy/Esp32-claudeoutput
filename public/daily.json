@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-14T11:20:02-08:00",
+  "generated_at": "2026-12-15T07:26:05-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Tech spent millions courting Xavier Becerra. Now comes the AI fight",
-      "url": "https://sfstandard.com/2026/12/14/tech-spent-millions-courting-xavier-becerra-now-comes-ai-fight/"
+      "title": "Its predecessor fizzled. But this audacious Japanese restaurant may have cracked the code",
+      "url": "https://sfstandard.com/2026/12/15/shinka-restaurant-review/"
     },
     {
       "source": "NPR",
-      "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+      "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+      "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast"
     },
     {
       "source": "BBC",
-      "title": "'We've lived the same stories,' Gisele Pelicot tells Joanne Young as they meet for the first time",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss"
+      "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "A slow-motion eviction? SF sues landlord who boarded up the only elevator",
-      "url": "https://sfstandard.com/2026/12/14/sf-city-attorney-sues-landlord-boarded-up-elevator-1086-post/"
+      "title": "Trade season starts now: How the Warriors can find Steph Curry the help he deserves",
+      "url": "https://sfstandard.com/2026/12/15/golden-state-warriors-trade-options-curry/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "high 60, low 41. best outside window: 11am to 8pm",
-  "valid_until_epoch": 1797304802,
+  "text": "high 59, low 42. best outside window: 10am to 7pm",
+  "valid_until_epoch": 1797377165,
   "version": 1
 }
