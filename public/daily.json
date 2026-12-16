@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-16T00:36:05-08:00",
+  "generated_at": "2026-12-16T11:27:59-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "'She should be alive today': Quinn's supporters say video doesn't justify killing",
-      "url": "https://sfstandard.com/2026/12/15/olivia-kim-quinn-rally-city-hall-video-family-statement/"
+      "title": "Baby payday: SF to give cash to new and expectant moms",
+      "url": "https://sfstandard.com/2026/12/16/san-francisco-cash-for-moms-baby-boost/"
     },
     {
       "source": "NPR",
-      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
-    },
-    {
-      "source": "BBC",
-      "title": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
-      "url": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss"
+      "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail"
     },
     {
       "source": "SF Standard",
-      "title": "Video shows Olivia Kim Quinn road rage incident three years before fatal shooting",
-      "url": "https://sfstandard.com/2026/12/15/quinn-road-rage-video-license-suspended/"
+      "title": "SF's nomadic art museum is launching its next project in its director's backyard",
+      "url": "https://sfstandard.com/2026/12/16/ica-sf-bernal-heights-mural-project/"
+    },
+    {
+      "source": "NPR",
+      "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
-  "source": "fallback",
-  "text": "",
-  "valid_until_epoch": 1797438965,
+  "source": "weather",
+  "text": "today stays cool: 42 to 58. warmest: 12pm to 3pm",
+  "valid_until_epoch": 1797478079,
   "version": 1
 }
