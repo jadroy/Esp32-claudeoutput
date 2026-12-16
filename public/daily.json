@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-15T07:26:05-08:00",
+  "generated_at": "2026-12-16T00:36:05-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Its predecessor fizzled. But this audacious Japanese restaurant may have cracked the code",
-      "url": "https://sfstandard.com/2026/12/15/shinka-restaurant-review/"
+      "title": "'She should be alive today': Quinn's supporters say video doesn't justify killing",
+      "url": "https://sfstandard.com/2026/12/15/olivia-kim-quinn-rally-city-hall-video-family-statement/"
     },
     {
       "source": "NPR",
-      "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
-      "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast"
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
     },
     {
       "source": "BBC",
-      "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss"
+      "title": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
+      "url": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Trade season starts now: How the Warriors can find Steph Curry the help he deserves",
-      "url": "https://sfstandard.com/2026/12/15/golden-state-warriors-trade-options-curry/"
+      "title": "Video shows Olivia Kim Quinn road rage incident three years before fatal shooting",
+      "url": "https://sfstandard.com/2026/12/15/quinn-road-rage-video-license-suspended/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
-  "source": "weather",
-  "text": "high 59, low 42. best outside window: 10am to 7pm",
-  "valid_until_epoch": 1797377165,
+  "source": "fallback",
+  "text": "",
+  "valid_until_epoch": 1797438965,
   "version": 1
 }
