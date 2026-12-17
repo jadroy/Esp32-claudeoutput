@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-17T01:54:04-08:00",
+  "generated_at": "2026-12-17T09:55:39-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "From fireworks to crickets: Why SF supervisors stopped grilling Mayor Lurie",
-      "url": "https://sfstandard.com/2026/12/16/power-play-sf-daniel-lurie-board-supervisors-question-president/"
+      "title": "'An unheard of exodus': AI labs are gutting the universities that built Silicon Valley",
+      "url": "https://sfstandard.com/2026/12/17/ai-labs-poaching-university-professors/"
     },
     {
       "source": "NPR",
-      "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows"
     },
     {
       "source": "BBC",
-      "title": "Poundland saved in last-minute rescue deal",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+      "title": "Watch: Key measures in Burnham's 10-year plan",
+      "url": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "SFUSD poised to shed state oversight after clean audit",
-      "url": "https://sfstandard.com/2026/12/16/sfusd-poised-shed-state-oversight-clean-audit/"
+      "title": "Silicon Valley apartments are so rare that a new Los Altos unit rented for $11K",
+      "url": "https://sfstandard.com/2026/12/17/silicon-valley-apartments-rare-new-los-altos-unit-rented-11k/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "high 59, low 43. best outside window: 10am to 8pm",
-  "valid_until_epoch": 1797530044,
+  "text": "today stays cool: 43 to 57. warmest: 12pm to 5pm",
+  "valid_until_epoch": 1797558939,
   "version": 1
 }
