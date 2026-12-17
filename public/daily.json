@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-16T11:27:59-08:00",
+  "generated_at": "2026-12-16T17:47:06-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Baby payday: SF to give cash to new and expectant moms",
-      "url": "https://sfstandard.com/2026/12/16/san-francisco-cash-for-moms-baby-boost/"
+      "title": "SFUSD poised to shed state oversight after clean audit",
+      "url": "https://sfstandard.com/2026/12/16/sfusd-poised-shed-state-oversight-clean-audit/"
     },
     {
       "source": "NPR",
-      "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail"
+      "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support"
+    },
+    {
+      "source": "BBC",
+      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "SF's nomadic art museum is launching its next project in its director's backyard",
-      "url": "https://sfstandard.com/2026/12/16/ica-sf-bernal-heights-mural-project/"
-    },
-    {
-      "source": "NPR",
-      "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house"
+      "title": "Andreessen Horowitz selects Union Square as location for new founder school",
+      "url": "https://sfstandard.com/2026/12/16/horowitz-andreessen-academy-union-square/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 42 to 58. warmest: 12pm to 3pm",
-  "valid_until_epoch": 1797478079,
+  "text": "high 59, low 42. best outside window: 5pm to 7pm",
+  "valid_until_epoch": 1797500826,
   "version": 1
 }
