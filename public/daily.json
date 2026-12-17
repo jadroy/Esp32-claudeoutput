@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-17T09:55:39-08:00",
+  "generated_at": "2026-12-17T14:06:58-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "'An unheard of exodus': AI labs are gutting the universities that built Silicon Valley",
-      "url": "https://sfstandard.com/2026/12/17/ai-labs-poaching-university-professors/"
+      "title": "Christine Pelosi failed to register consulting firm for nearly a decade",
+      "url": "https://sfstandard.com/2026/12/17/christine-pelosi-failed-register-consulting-firm-nearly-decade/"
     },
     {
       "source": "NPR",
-      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows"
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
     },
     {
       "source": "BBC",
-      "title": "Watch: Key measures in Burnham's 10-year plan",
-      "url": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss"
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Silicon Valley apartments are so rare that a new Los Altos unit rented for $11K",
-      "url": "https://sfstandard.com/2026/12/17/silicon-valley-apartments-rare-new-los-altos-unit-rented-11k/"
+      "title": "'We're being evicted': Protests erupt at school chosen to host Mandarin immersion program",
+      "url": "https://sfstandard.com/2026/12/17/paul-revere-chosen-for-mandarin-immersion-school/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 43 to 57. warmest: 12pm to 5pm",
-  "valid_until_epoch": 1797558939,
+  "text": "today stays cool: 43 to 58. warmest: 2pm to 5pm",
+  "valid_until_epoch": 1797574018,
   "version": 1
 }
