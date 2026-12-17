@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-16T17:47:06-08:00",
+  "generated_at": "2026-12-17T01:54:04-08:00",
   "headlines": [
+    {
+      "source": "SF Standard",
+      "title": "From fireworks to crickets: Why SF supervisors stopped grilling Mayor Lurie",
+      "url": "https://sfstandard.com/2026/12/16/power-play-sf-daniel-lurie-board-supervisors-question-president/"
+    },
+    {
+      "source": "NPR",
+      "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+    },
+    {
+      "source": "BBC",
+      "title": "Poundland saved in last-minute rescue deal",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "SF Standard",
       "title": "SFUSD poised to shed state oversight after clean audit",
       "url": "https://sfstandard.com/2026/12/16/sfusd-poised-shed-state-oversight-clean-audit/"
-    },
-    {
-      "source": "NPR",
-      "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support"
-    },
-    {
-      "source": "BBC",
-      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "SF Standard",
-      "title": "Andreessen Horowitz selects Union Square as location for new founder school",
-      "url": "https://sfstandard.com/2026/12/16/horowitz-andreessen-academy-union-square/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "high 59, low 42. best outside window: 5pm to 7pm",
-  "valid_until_epoch": 1797500826,
+  "text": "high 59, low 43. best outside window: 10am to 8pm",
+  "valid_until_epoch": 1797530044,
   "version": 1
 }
