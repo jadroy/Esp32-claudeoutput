@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-18T04:49:03-08:00",
+  "generated_at": "2026-12-18T11:45:57-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "The 13-1 49ers: Purdy's record chase, No. 1 seed math, and late hiccups in L.A.",
-      "url": "https://sfstandard.com/2026/12/17/49ers-chargers-takeaways-purdy-passer-rating-record/"
+      "title": "'Silicon Valley has gone off the rails': Billionaire Chris Larsen confronts AI risks",
+      "url": "https://sfstandard.com/2026/12/18/billionaire-chris-larsen-pivots-nonprofit-focus-ai-s-existential-risks/"
     },
     {
       "source": "NPR",
-      "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-      "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
     },
     {
       "source": "BBC",
-      "title": "Palace statement was 'reasonable', Burnham says",
-      "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss"
+      "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+      "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Ted Cruz blocks Senate celebration of Valkyries' championship",
-      "url": "https://sfstandard.com/2026/12/17/ted-cruz-valkyrires-resolution-adam-schiff-blocked/"
+      "title": "Kawakami: Threat levels and solutions to all the 49ers' minor/major vulnerabilities",
+      "url": "https://sfstandard.com/2026/12/18/49ers-super-bowl-threats-pineiro-kicking-injuries/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "high 61, low 43. best outside window: 10am to 9pm",
-  "valid_until_epoch": 1797626943,
+  "text": "high 61, low 41. best outside window: 11am to 8pm",
+  "valid_until_epoch": 1797651957,
   "version": 1
 }
