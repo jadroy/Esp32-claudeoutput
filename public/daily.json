@@ -1,16 +1,16 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-17T14:06:58-08:00",
+  "generated_at": "2026-12-17T21:26:37-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Christine Pelosi failed to register consulting firm for nearly a decade",
-      "url": "https://sfstandard.com/2026/12/17/christine-pelosi-failed-register-consulting-firm-nearly-decade/"
+      "title": "The 13-1 49ers: Purdy's record chase, No. 1 seed math, and late hiccups in L.A.",
+      "url": "https://sfstandard.com/2026/12/17/49ers-chargers-takeaways-purdy-passer-rating-record/"
     },
     {
       "source": "NPR",
-      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
     },
     {
       "source": "BBC",
@@ -19,14 +19,14 @@
     },
     {
       "source": "SF Standard",
-      "title": "'We're being evicted': Protests erupt at school chosen to host Mandarin immersion program",
-      "url": "https://sfstandard.com/2026/12/17/paul-revere-chosen-for-mandarin-immersion-school/"
+      "title": "Ted Cruz blocks Senate celebration of Valkyries' championship",
+      "url": "https://sfstandard.com/2026/12/17/ted-cruz-valkyrires-resolution-adam-schiff-blocked/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 43 to 58. warmest: 2pm to 5pm",
-  "valid_until_epoch": 1797574018,
+  "text": "ingleside: high 59, low 43. no weather drama scheduled.",
+  "valid_until_epoch": 1797600397,
   "version": 1
 }
