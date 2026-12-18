@@ -1,6 +1,6 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-17T21:26:37-08:00",
+  "generated_at": "2026-12-18T04:49:03-08:00",
   "headlines": [
     {
       "source": "SF Standard",
@@ -9,13 +9,13 @@
     },
     {
       "source": "NPR",
-      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+      "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+      "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
     },
     {
       "source": "BBC",
-      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+      "title": "Palace statement was 'reasonable', Burnham says",
+      "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
@@ -26,7 +26,7 @@
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "ingleside: high 59, low 43. no weather drama scheduled.",
-  "valid_until_epoch": 1797600397,
+  "text": "high 61, low 43. best outside window: 10am to 9pm",
+  "valid_until_epoch": 1797626943,
   "version": 1
 }
