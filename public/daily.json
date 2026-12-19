@@ -1,16 +1,16 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-19T01:15:32-08:00",
+  "generated_at": "2026-12-19T07:02:23-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "'Increasingly pessimistic': High-speed rail's funding lifeline is drying up",
-      "url": "https://sfstandard.com/2026/12/18/money-keeping-high-speed-rail-alive-drying/"
+      "title": "Common visits Meski, a Midway concert goes sour, and Sydney Sweeney has Princess genes",
+      "url": "https://sfstandard.com/2026/12/19/common-visits-meski-midway-concert-goes-sour-sydney-sweeney-has-princess-genes/"
     },
     {
       "source": "NPR",
-      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-      "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed"
+      "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+      "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
     },
     {
       "source": "BBC",
@@ -19,14 +19,14 @@
     },
     {
       "source": "SF Standard",
-      "title": "SF schools chief faces angry parents over Mandarin immersion takeover",
-      "url": "https://sfstandard.com/2026/12/18/sf-schools-chief-faces-angry-parents-mandarin-immersion-takeover/"
+      "title": "Between the line and Lily: A long day with a Bay Area chef who never stops",
+      "url": "https://sfstandard.com/2026/12/19/phong-nguyen-chef-restaurants-fatherhood/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "high 61, low 47. best outside window: 9am to 9pm",
-  "valid_until_epoch": 1797700532,
+  "text": "high 62, low 45. best outside window: 9am to 8pm",
+  "valid_until_epoch": 1797721343,
   "version": 1
 }
