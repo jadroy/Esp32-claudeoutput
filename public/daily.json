@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-19T07:02:23-08:00",
+  "generated_at": "2026-12-19T11:07:23-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Common visits Meski, a Midway concert goes sour, and Sydney Sweeney has Princess genes",
-      "url": "https://sfstandard.com/2026/12/19/common-visits-meski-midway-concert-goes-sour-sydney-sweeney-has-princess-genes/"
+      "title": "Senate passes Valkyries resolution, unchanged, a day after Ted Cruz blocked it",
+      "url": "https://sfstandard.com/2026/12/19/senate-passes-valkyries-resolution-ted-cruz-adam-schiff/"
     },
     {
       "source": "NPR",
-      "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+      "title": "As in-laws take their property, these widows have no time to mourn",
       "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
     },
     {
       "source": "BBC",
-      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-      "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Between the line and Lily: A long day with a Bay Area chef who never stops",
-      "url": "https://sfstandard.com/2026/12/19/phong-nguyen-chef-restaurants-fatherhood/"
+      "title": "Common visits Meski, a Midway concert goes sour, and Sydney Sweeney has Princess genes",
+      "url": "https://sfstandard.com/2026/12/19/common-visits-meski-midway-concert-goes-sour-sydney-sweeney-has-princess-genes/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "high 62, low 45. best outside window: 9am to 8pm",
-  "valid_until_epoch": 1797721343,
+  "text": "high 60, low 44. best outside window: 11am to 9pm",
+  "valid_until_epoch": 1797736043,
   "version": 1
 }
