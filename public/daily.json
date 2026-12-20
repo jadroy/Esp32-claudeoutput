@@ -1,6 +1,6 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-19T21:04:07-08:00",
+  "generated_at": "2026-12-20T04:20:48-08:00",
   "headlines": [
     {
       "source": "SF Standard",
@@ -9,8 +9,8 @@
     },
     {
       "source": "NPR",
-      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket"
+      "title": "4 million Americans have no vote in Congress. Who represents them?",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress"
     },
     {
       "source": "BBC",
@@ -26,7 +26,7 @@
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "ingleside: high 62, low 44. no weather drama scheduled.",
-  "valid_until_epoch": 1797771847,
+  "text": "rain starts around 3pm. best walk window: 7am to 1pm",
+  "valid_until_epoch": 1797798048,
   "version": 1
 }
