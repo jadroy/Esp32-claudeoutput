@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-20T04:20:48-08:00",
+  "generated_at": "2026-12-20T11:20:23-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Senate passes Valkyries resolution, unchanged, a day after Ted Cruz blocked it",
-      "url": "https://sfstandard.com/2026/12/19/senate-passes-valkyries-resolution-ted-cruz-adam-schiff/"
+      "title": "Man dies in grisly N Judah incident; Muni pulls train operator",
+      "url": "https://sfstandard.com/2026/12/20/muni-n-judah-train-death-irving-fifth-avenue-inner-sunset/"
     },
     {
       "source": "NPR",
-      "title": "4 million Americans have no vote in Congress. Who represents them?",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress"
+      "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+      "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again"
     },
     {
       "source": "BBC",
-      "title": "Briefings against King over Lords plan must stop, says No 10",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Common visits Meski, a Midway concert goes sour, and Sydney Sweeney has Princess genes",
-      "url": "https://sfstandard.com/2026/12/19/common-visits-meski-midway-concert-goes-sour-sydney-sweeney-has-princess-genes/"
+      "title": "Steph or Stephless: At 38, Curry still decides who the Warriors are",
+      "url": "https://sfstandard.com/2026/12/20/warriors-without-steph-curry-record-steve-kerr-lineups/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain starts around 3pm. best walk window: 7am to 1pm",
-  "valid_until_epoch": 1797798048,
+  "text": "rain starts around 3pm. best walk window: 11am to 1pm",
+  "valid_until_epoch": 1797823223,
   "version": 1
 }
