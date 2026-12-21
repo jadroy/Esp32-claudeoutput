@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-20T16:24:13-08:00",
+  "generated_at": "2026-12-21T02:38:28-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Man dies in grisly N Judah incident; Muni pulls train operator",
-      "url": "https://sfstandard.com/2026/12/20/muni-n-judah-train-death-irving-fifth-avenue-inner-sunset/"
+      "title": "The biggest SF Bay Area political surprises of 2026",
+      "url": "https://sfstandard.com/2026/12/20/power-play-biggest-sf-bay-area-political-surprises-2026/"
     },
     {
       "source": "NPR",
-      "title": "Many Americans balk at AI in a new poll; Timothee Chalamet is right there with them",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai"
+      "title": "How Trump administration visa policy has led to a new wave of family separations",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations"
     },
     {
       "source": "BBC",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Steph or Stephless: At 38, Curry still decides who the Warriors are",
-      "url": "https://sfstandard.com/2026/12/20/warriors-without-steph-curry-record-steve-kerr-lineups/"
+      "title": "OpenAI says its agents staged a 'wedding' and trained a 'daughter'",
+      "url": "https://sfstandard.com/2026/12/20/openai-agents-wedding-daughter-eim1-misalignment-report/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain becomes likely around 4pm. umbrella day.",
-  "valid_until_epoch": 1797841453,
+  "text": "rain becomes likely around 4am. umbrella day.",
+  "valid_until_epoch": 1797878308,
   "version": 1
 }
