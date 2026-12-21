@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-21T02:38:28-08:00",
+  "generated_at": "2026-12-21T13:04:18-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "The biggest SF Bay Area political surprises of 2026",
-      "url": "https://sfstandard.com/2026/12/20/power-play-biggest-sf-bay-area-political-surprises-2026/"
+      "title": "Your own AI-made Warriors broadcast? Why the NBA's dream is a nightmare",
+      "url": "https://sfstandard.com/2026/12/21/adam-silver-ai-nba-broadcasts-warriors/"
     },
     {
       "source": "NPR",
-      "title": "How Trump administration visa policy has led to a new wave of family separations",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations"
+      "title": "2026: The images that stayed with us",
+      "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us"
     },
     {
       "source": "BBC",
-      "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
+      "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "OpenAI says its agents staged a 'wedding' and trained a 'daughter'",
-      "url": "https://sfstandard.com/2026/12/20/openai-agents-wedding-daughter-eim1-misalignment-report/"
+      "title": "The city's splashiest new Italian restaurant goes all in on tradition",
+      "url": "https://sfstandard.com/2026/12/21/lucania-sf-new-italian-restaurant-a16/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain becomes likely around 4am. umbrella day.",
-  "valid_until_epoch": 1797878308,
+  "text": "today stays cool: 41 to 52. warmest: 1pm to 4pm",
+  "valid_until_epoch": 1797915858,
   "version": 1
 }
