@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-22T02:16:49-08:00",
+  "generated_at": "2026-12-22T11:20:52-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Jailhouse therapist sexually abused female inmates: lawsuit",
-      "url": "https://sfstandard.com/2026/12/21/jailhouse-therapist-sexually-abused-female-inmates-lawsuit/"
+      "title": "Zohran Mamdani wants cheaper groceries. In one Bayview market, they're already free",
+      "url": "https://sfstandard.com/2026/12/22/free-district-10-community-grocery-market/"
     },
     {
       "source": "NPR",
-      "title": "2028's presidential swing states could be larger after Democrats won big this year",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election"
+      "title": "CDC releases a measles-response plan, but it's short on specifics",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics"
     },
     {
       "source": "BBC",
-      "title": "Rape charity 'inundated' with calls after Joanne Young case",
-      "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss"
+      "title": "Police hunt seventh suspect in Joanne Young case",
+      "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "'Section 415' podcast: Why this is the 49ers' best shot at a Super Bowl",
-      "url": "https://sfstandard.com/section-415/2026/12/21/49ers-super-bowl-chances-podcast/"
+      "title": "AI has finally arrived in Washington. Cue the political theater",
+      "url": "https://sfstandard.com/2026/12/22/ai-regulation-congress-political-theater/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 40 to 52. warmest: 11am to 5pm",
-  "valid_until_epoch": 1797963409,
+  "text": "today stays cool: 40 to 52. warmest: 12pm to 5pm",
+  "valid_until_epoch": 1797996052,
   "version": 1
 }
