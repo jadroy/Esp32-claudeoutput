@@ -1,16 +1,16 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-21T13:04:18-08:00",
+  "generated_at": "2026-12-21T18:41:06-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Your own AI-made Warriors broadcast? Why the NBA's dream is a nightmare",
-      "url": "https://sfstandard.com/2026/12/21/adam-silver-ai-nba-broadcasts-warriors/"
+      "title": "Jailhouse therapist sexually abused female inmates: lawsuit",
+      "url": "https://sfstandard.com/2026/12/21/jailhouse-therapist-sexually-abused-female-inmates-lawsuit/"
     },
     {
       "source": "NPR",
-      "title": "2026: The images that stayed with us",
-      "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us"
+      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
     },
     {
       "source": "BBC",
@@ -19,14 +19,14 @@
     },
     {
       "source": "SF Standard",
-      "title": "The city's splashiest new Italian restaurant goes all in on tradition",
-      "url": "https://sfstandard.com/2026/12/21/lucania-sf-new-italian-restaurant-a16/"
+      "title": "'Section 415' podcast: Why this is the 49ers' best shot at a Super Bowl",
+      "url": "https://sfstandard.com/section-415/2026/12/21/49ers-super-bowl-chances-podcast/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 41 to 52. warmest: 1pm to 4pm",
-  "valid_until_epoch": 1797915858,
+  "text": "today stays cool: 41 to 52. warmest: 6pm to 8pm",
+  "valid_until_epoch": 1797936066,
   "version": 1
 }
