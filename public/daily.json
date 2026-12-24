@@ -1,6 +1,6 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-23T17:29:27-08:00",
+  "generated_at": "2026-12-24T02:26:15-08:00",
   "headlines": [
     {
       "source": "SF Standard",
@@ -9,12 +9,12 @@
     },
     {
       "source": "NPR",
-      "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel"
+      "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers"
     },
     {
       "source": "BBC",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
       "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -26,7 +26,7 @@
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 36 to 53. warmest: 5pm to 6pm",
-  "valid_until_epoch": 1798104567,
+  "text": "rain starts around 9pm. best walk window: 10am to 8pm",
+  "valid_until_epoch": 1798136775,
   "version": 1
 }
