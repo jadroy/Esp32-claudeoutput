@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-24T02:26:15-08:00",
+  "generated_at": "2026-12-24T10:45:20-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "In 1994, the 49ers had to slay the Cowboys to win it all. This season, it's the Chiefs",
-      "url": "https://sfstandard.com/2026/12/23/49ers-chiefs-rivalry-super-bowl-cowboys-1994/"
+      "title": "Hollywood, you're obsessed: Ranking 2026's best Silicon Valley movies and shows",
+      "url": "https://sfstandard.com/2026/12/24/best-silicon-valley-movies-tv-shows-2026/"
     },
     {
       "source": "NPR",
-      "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers"
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
     },
     {
       "source": "BBC",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "'Gotta be a lion to catch a lion': SF cops on what they learned from Clint Eastwood",
-      "url": "https://sfstandard.com/2026/12/23/sfpd-clint-eastwood-dirty-harry/"
+      "title": "Muni's most feared and loathed workers are pretty nice, actually",
+      "url": "https://sfstandard.com/2026/12/24/muni-fare-inspectors-ride-along/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain starts around 9pm. best walk window: 10am to 8pm",
-  "valid_until_epoch": 1798136775,
+  "text": "rain starts around 10pm. best walk window: 11am to 8pm",
+  "valid_until_epoch": 1798166720,
   "version": 1
 }
