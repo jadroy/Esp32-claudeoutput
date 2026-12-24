@@ -1,11 +1,11 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-23T11:00:13-08:00",
+  "generated_at": "2026-12-23T17:29:27-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Can AI save a bakery? A SoMa hackathon challenged people to try",
-      "url": "https://sfstandard.com/2026/12/23/ai-bakery-hackathon/"
+      "title": "In 1994, the 49ers had to slay the Cowboys to win it all. This season, it's the Chiefs",
+      "url": "https://sfstandard.com/2026/12/23/49ers-chiefs-rivalry-super-bowl-cowboys-1994/"
     },
     {
       "source": "NPR",
@@ -14,19 +14,19 @@
     },
     {
       "source": "BBC",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Lurie-linked downtown booster group stumbled through its first full year",
-      "url": "https://sfstandard.com/2026/12/23/san-francisco-downtown-development-corp-turmoil/"
+      "title": "'Gotta be a lion to catch a lion': SF cops on what they learned from Clint Eastwood",
+      "url": "https://sfstandard.com/2026/12/23/sfpd-clint-eastwood-dirty-harry/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 36 to 51. warmest: 12pm to 5pm",
-  "valid_until_epoch": 1798081213,
+  "text": "today stays cool: 36 to 53. warmest: 5pm to 6pm",
+  "valid_until_epoch": 1798104567,
   "version": 1
 }
