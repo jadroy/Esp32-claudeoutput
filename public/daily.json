@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-25T02:37:17-08:00",
+  "generated_at": "2026-12-25T10:43:52-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Hollywood, you're obsessed: Ranking 2026's best Silicon Valley movies and shows",
-      "url": "https://sfstandard.com/2026/12/24/best-silicon-valley-movies-tv-shows-2026/"
+      "title": "22 restaurants and bars that are open on Christmas Day",
+      "url": "https://sfstandard.com/2026/12/25/san-francisco-restaurants-bars-open-christmas/"
     },
     {
       "source": "NPR",
-      "title": "How 'love thy neighbor' became a political rallying cry",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry"
+      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult"
     },
     {
       "source": "BBC",
-      "title": "Camilla to miss traditional service at Sandringham due to flu",
-      "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
+      "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Muni's most feared and loathed workers are pretty nice, actually",
-      "url": "https://sfstandard.com/2026/12/24/muni-fare-inspectors-ride-along/"
+      "title": "17 questions, 1 wild year: Take our 2026 San Francisco politics IQ test",
+      "url": "https://sfstandard.com/2026/12/25/san-francisco-california-politics-quiz-2026/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain becomes likely around 2am. umbrella day.",
-  "valid_until_epoch": 1798223837,
+  "text": "today stays cool: 46 to 56. warmest: 11am to 5pm",
+  "valid_until_epoch": 1798253032,
   "version": 1
 }
