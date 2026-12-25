@@ -1,6 +1,6 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-24T10:45:20-08:00",
+  "generated_at": "2026-12-24T17:20:48-08:00",
   "headlines": [
     {
       "source": "SF Standard",
@@ -9,8 +9,8 @@
     },
     {
       "source": "NPR",
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel"
     },
     {
       "source": "BBC",
@@ -26,7 +26,7 @@
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain starts around 10pm. best walk window: 11am to 8pm",
-  "valid_until_epoch": 1798166720,
+  "text": "rain starts around 9pm. best walk window: 5pm to 9pm",
+  "valid_until_epoch": 1798190448,
   "version": 1
 }
