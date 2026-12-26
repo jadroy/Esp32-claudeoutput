@@ -1,6 +1,6 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-25T10:43:52-08:00",
+  "generated_at": "2026-12-25T17:12:29-08:00",
   "headlines": [
     {
       "source": "SF Standard",
@@ -9,8 +9,8 @@
     },
     {
       "source": "NPR",
-      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult"
+      "title": "Faith leaders warn AI personhood would harm society",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence"
     },
     {
       "source": "BBC",
@@ -26,7 +26,7 @@
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 46 to 56. warmest: 11am to 5pm",
-  "valid_until_epoch": 1798253032,
+  "text": "today stays cool: 46 to 56. warmest: 5pm to 12am",
+  "valid_until_epoch": 1798276349,
   "version": 1
 }
