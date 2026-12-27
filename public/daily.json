@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-27T05:21:07-08:00",
+  "generated_at": "2026-12-27T11:49:03-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Storm and king tide flood SF streets, close Marina Boulevard, and strand a Waymo",
-      "url": "https://sfstandard.com/2026/12/26/san-francisco-storm-king-tide-flooding-marina-boulevard/"
+      "title": "Must-try 'secret' menu items at SF restaurants, according to a panel of pros",
+      "url": "https://sfstandard.com/2026/12/27/sf-restaurants-secret-menu-items/"
     },
     {
       "source": "NPR",
-      "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana"
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
     },
     {
       "source": "BBC",
-      "title": "England faces more water restrictions this summer unless heavy rain falls",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "'Hell of a trade': The Nuggets made the move the Warriors need to avoid disaster",
-      "url": "https://sfstandard.com/2026/12/26/hell-trade-nuggets-made-move-warriors-need-avoid-disaster/"
+      "title": "The Marina's newest cocktail bar is very serious about unserious drinks",
+      "url": "https://sfstandard.com/2026/12/27/stir-crazy-cocktail-bar/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 44 to 55. warmest: 1pm to 5pm",
-  "valid_until_epoch": 1798406467,
+  "text": "today stays cool: 44 to 55. warmest: 1pm to 7pm",
+  "valid_until_epoch": 1798429743,
   "version": 1
 }
