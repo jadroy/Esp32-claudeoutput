@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-26T13:51:52-08:00",
+  "generated_at": "2026-12-26T21:48:27-08:00",
   "headlines": [
+    {
+      "source": "SF Standard",
+      "title": "Storm and king tide flood SF streets, close Marina Boulevard, and strand a Waymo",
+      "url": "https://sfstandard.com/2026/12/26/san-francisco-storm-king-tide-flooding-marina-boulevard/"
+    },
+    {
+      "source": "NPR",
+      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+    },
+    {
+      "source": "BBC",
+      "title": "England faces more water restrictions this summer unless heavy rain falls",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "SF Standard",
       "title": "'Hell of a trade': The Nuggets made the move the Warriors need to avoid disaster",
       "url": "https://sfstandard.com/2026/12/26/hell-trade-nuggets-made-move-warriors-need-avoid-disaster/"
-    },
-    {
-      "source": "NPR",
-      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
-    },
-    {
-      "source": "BBC",
-      "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
-      "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "SF Standard",
-      "title": "The outrageous, irrational, psychotic obsession of surfing California's deadliest wave",
-      "url": "https://sfstandard.com/2026/12/26/mavericks-big-wave-surfers-obsession/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain becomes likely around 1pm. umbrella day.",
-  "valid_until_epoch": 1798350712,
+  "text": "today stays cool: 47 to 57. warmest: 9pm to 12am",
+  "valid_until_epoch": 1798379307,
   "version": 1
 }
