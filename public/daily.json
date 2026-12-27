@@ -1,6 +1,6 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-26T21:48:27-08:00",
+  "generated_at": "2026-12-27T05:21:07-08:00",
   "headlines": [
     {
       "source": "SF Standard",
@@ -9,8 +9,8 @@
     },
     {
       "source": "NPR",
-      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+      "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana"
     },
     {
       "source": "BBC",
@@ -26,7 +26,7 @@
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 47 to 57. warmest: 9pm to 12am",
-  "valid_until_epoch": 1798379307,
+  "text": "today stays cool: 44 to 55. warmest: 1pm to 5pm",
+  "valid_until_epoch": 1798406467,
   "version": 1
 }
