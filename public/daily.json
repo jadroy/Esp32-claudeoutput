@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-28T03:34:27-08:00",
+  "generated_at": "2026-12-28T14:30:07-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "'Reality check': The 49ers have a Chiefs problem only a Super Bowl can fix",
-      "url": "https://sfstandard.com/2026/12/27/49ers-chiefs-kyle-shanahan-steve-spagnuolo-super-bowl/"
+      "title": "The Warriors are sticking with Draymond Green. Only he can prove them right",
+      "url": "https://sfstandard.com/2026/12/28/draymond-green-warriors-slump-steve-kerr-bench/"
     },
     {
       "source": "NPR",
-      "title": "Remembering the actors, writers and artists we lost in 2026",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026"
+      "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine"
     },
     {
       "source": "BBC",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Kawakami: The December 49ers look a little fragile, but it's all about what comes next",
-      "url": "https://sfstandard.com/2026/12/27/49ers-need-mike-evans-deebo-samuel-beat-chiefs/"
+      "title": "In a Chinatown SRO, seniors play a housing lottery they can't afford to win",
+      "url": "https://sfstandard.com/2026/12/28/time-i-die-chinatown-seniors-waiting-decades-affordable-housing/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain starts around 11am. best walk window: 4am to 10am",
-  "valid_until_epoch": 1798486467,
+  "text": "rain becomes likely around 2pm. umbrella day.",
+  "valid_until_epoch": 1798525807,
   "version": 1
 }
