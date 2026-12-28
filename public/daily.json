@@ -1,16 +1,16 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-27T11:49:03-08:00",
+  "generated_at": "2026-12-27T17:07:24-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Must-try 'secret' menu items at SF restaurants, according to a panel of pros",
-      "url": "https://sfstandard.com/2026/12/27/sf-restaurants-secret-menu-items/"
+      "title": "The 13-2 49ers: An ugly loss to the Chiefs exposes problems that a great record can't hide",
+      "url": "https://sfstandard.com/2026/12/27/49ers-chiefs-loss-shanahan-purdy-arrowhead/"
     },
     {
       "source": "NPR",
-      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
     },
     {
       "source": "BBC",
@@ -19,14 +19,14 @@
     },
     {
       "source": "SF Standard",
-      "title": "The Marina's newest cocktail bar is very serious about unserious drinks",
-      "url": "https://sfstandard.com/2026/12/27/stir-crazy-cocktail-bar/"
+      "title": "San Francisco braces for back-to-back storms through New Year's Day",
+      "url": "https://sfstandard.com/2026/12/27/san-francisco-storm-forecast-flood-watch-new-years/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 44 to 55. warmest: 1pm to 7pm",
-  "valid_until_epoch": 1798429743,
+  "text": "today stays cool: 44 to 54. warmest: 5pm to 11pm",
+  "valid_until_epoch": 1798448844,
   "version": 1
 }
