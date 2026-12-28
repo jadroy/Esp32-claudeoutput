@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-27T17:07:24-08:00",
+  "generated_at": "2026-12-28T03:34:27-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "The 13-2 49ers: An ugly loss to the Chiefs exposes problems that a great record can't hide",
-      "url": "https://sfstandard.com/2026/12/27/49ers-chiefs-loss-shanahan-purdy-arrowhead/"
+      "title": "'Reality check': The 49ers have a Chiefs problem only a Super Bowl can fix",
+      "url": "https://sfstandard.com/2026/12/27/49ers-chiefs-kyle-shanahan-steve-spagnuolo-super-bowl/"
     },
     {
       "source": "NPR",
-      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+      "title": "Remembering the actors, writers and artists we lost in 2026",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026"
     },
     {
       "source": "BBC",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "San Francisco braces for back-to-back storms through New Year's Day",
-      "url": "https://sfstandard.com/2026/12/27/san-francisco-storm-forecast-flood-watch-new-years/"
+      "title": "Kawakami: The December 49ers look a little fragile, but it's all about what comes next",
+      "url": "https://sfstandard.com/2026/12/27/49ers-need-mike-evans-deebo-samuel-beat-chiefs/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 44 to 54. warmest: 5pm to 11pm",
-  "valid_until_epoch": 1798448844,
+  "text": "rain starts around 11am. best walk window: 4am to 10am",
+  "valid_until_epoch": 1798486467,
   "version": 1
 }
