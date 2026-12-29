@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-28T23:10:36-08:00",
+  "generated_at": "2026-12-29T09:17:05-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Affordable housing, anyone? Gavin Newsom's mansion is for rent at $25,000 a month",
-      "url": "https://sfstandard.com/2026/12/28/newsom-renting-fair-oaks-home/"
+      "title": "The 8 people who will define Bay Area sports in 2027",
+      "url": "https://sfstandard.com/2026/12/29/bay-area-sports-2027-shanahan-purdy-dunleavy/"
     },
     {
       "source": "NPR",
-      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+      "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race"
     },
     {
       "source": "BBC",
-      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+      "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+      "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "The Warriors are sticking with Draymond Green. Only he can prove them right",
-      "url": "https://sfstandard.com/2026/12/28/draymond-green-warriors-slump-steve-kerr-bench/"
+      "title": "The hottest ticket in the SF fitness scene? A race that sells out like Coachella",
+      "url": "https://sfstandard.com/2026/12/29/hyrox-fitness-race-san-francisco/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 49 to 55. warmest: 11pm to 12am",
-  "valid_until_epoch": 1798557036,
+  "text": "rain becomes likely around 10am. umbrella day.",
+  "valid_until_epoch": 1798593425,
   "version": 1
 }
