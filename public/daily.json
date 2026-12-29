@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-29T09:17:05-08:00",
+  "generated_at": "2026-12-29T15:40:53-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "The 8 people who will define Bay Area sports in 2027",
-      "url": "https://sfstandard.com/2026/12/29/bay-area-sports-2027-shanahan-purdy-dunleavy/"
+      "title": "Back in the spotlight, Elizabeth Holmes seeks to overturn her conviction",
+      "url": "https://sfstandard.com/2026/12/29/back-spotlight-elizabeth-holmes-seeks-overturn-conviction/"
     },
     {
       "source": "NPR",
-      "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race"
+      "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk"
     },
     {
       "source": "BBC",
-      "title": "UK 'can't support' US strikes on Cuba, says Burnham",
-      "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "The hottest ticket in the SF fitness scene? A race that sells out like Coachella",
-      "url": "https://sfstandard.com/2026/12/29/hyrox-fitness-race-san-francisco/"
+      "title": "Kawakami: The Anthony Davis trade gives the Steph Curry era one last chance",
+      "url": "https://sfstandard.com/2026/12/29/warriors-anthony-davis-trade-steph-curry-last-chance/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain becomes likely around 10am. umbrella day.",
-  "valid_until_epoch": 1798593425,
+  "text": "rain becomes likely around 3pm. umbrella day.",
+  "valid_until_epoch": 1798616453,
   "version": 1
 }
