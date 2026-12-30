@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-30T11:47:16-08:00",
+  "generated_at": "2026-12-30T15:38:59-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Kawakami: The defiance, will, and chaotic magic of the Draymond Green Era",
-      "url": "https://sfstandard.com/2026/12/30/draymond-green-warriors-trade-legacy/"
+      "title": "No cover, no problem: 27 San Francisco bars to ring in the new year",
+      "url": "https://sfstandard.com/2026/12/30/new-years-eve-best-sf-bars/"
     },
     {
       "source": "NPR",
-      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
+      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
     },
     {
       "source": "BBC",
-      "title": "Cuba 'will not kneel before the empire', President Diaz-Canel says",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+      "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Storm updates: Bay Area soaked. Roads closed. More rain expected through New Year's Day",
-      "url": "https://sfstandard.com/2026/12/30/live-updates-storm-dumps-5-inches-bay-area-rain-ahead/"
+      "title": "'Section 415' podcast: Gabby Williams is The Standard's Sportsperson of the Year",
+      "url": "https://sfstandard.com/section-415/2026/12/30/gabby-williams-bay-area-2026/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain becomes likely around 11am. umbrella day.",
-  "valid_until_epoch": 1798688836,
+  "text": "today stays cool: 48 to 56. warmest: 3pm to 5pm",
+  "valid_until_epoch": 1798702739,
   "version": 1
 }
