@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-29T15:40:53-08:00",
+  "generated_at": "2026-12-29T22:33:02-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "Back in the spotlight, Elizabeth Holmes seeks to overturn her conviction",
-      "url": "https://sfstandard.com/2026/12/29/back-spotlight-elizabeth-holmes-seeks-overturn-conviction/"
+      "title": "'Section 415' podcast: Why the Warriors' Draymond Green era had to end",
+      "url": "https://sfstandard.com/section-415/2026/12/29/draymond-green-warriors-traded-podcast/"
     },
     {
       "source": "NPR",
-      "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk"
+      "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+      "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california"
     },
     {
       "source": "BBC",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Kawakami: The Anthony Davis trade gives the Steph Curry era one last chance",
-      "url": "https://sfstandard.com/2026/12/29/warriors-anthony-davis-trade-steph-curry-last-chance/"
+      "title": "Groundhog Day: Lawmakers failed to regulate social media. Will AI be any different?",
+      "url": "https://sfstandard.com/2026/12/29/ai-ceos-testify-congress/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain becomes likely around 3pm. umbrella day.",
-  "valid_until_epoch": 1798616453,
+  "text": "rain becomes likely around 10pm. umbrella day.",
+  "valid_until_epoch": 1798641182,
   "version": 1
 }
