@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-29T22:33:02-08:00",
+  "generated_at": "2026-12-30T11:47:16-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "'Section 415' podcast: Why the Warriors' Draymond Green era had to end",
-      "url": "https://sfstandard.com/section-415/2026/12/29/draymond-green-warriors-traded-podcast/"
+      "title": "Kawakami: The defiance, will, and chaotic magic of the Draymond Green Era",
+      "url": "https://sfstandard.com/2026/12/30/draymond-green-warriors-trade-legacy/"
     },
     {
       "source": "NPR",
-      "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
-      "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california"
+      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
     },
     {
       "source": "BBC",
-      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+      "title": "Cuba 'will not kneel before the empire', President Diaz-Canel says",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Groundhog Day: Lawmakers failed to regulate social media. Will AI be any different?",
-      "url": "https://sfstandard.com/2026/12/29/ai-ceos-testify-congress/"
+      "title": "Storm updates: Bay Area soaked. Roads closed. More rain expected through New Year's Day",
+      "url": "https://sfstandard.com/2026/12/30/live-updates-storm-dumps-5-inches-bay-area-rain-ahead/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "rain becomes likely around 10pm. umbrella day.",
-  "valid_until_epoch": 1798641182,
+  "text": "rain becomes likely around 11am. umbrella day.",
+  "valid_until_epoch": 1798688836,
   "version": 1
 }
