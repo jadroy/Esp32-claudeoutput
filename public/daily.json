@@ -1,11 +1,11 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-30T15:38:59-08:00",
+  "generated_at": "2026-12-30T22:25:37-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "No cover, no problem: 27 San Francisco bars to ring in the new year",
-      "url": "https://sfstandard.com/2026/12/30/new-years-eve-best-sf-bars/"
+      "title": "The SF Standard stories you couldn't stop reading in 2026",
+      "url": "https://sfstandard.com/2026/12/30/sf-standard-stories-couldn-t-stop-reading-2026/"
     },
     {
       "source": "NPR",
@@ -19,14 +19,14 @@
     },
     {
       "source": "SF Standard",
-      "title": "'Section 415' podcast: Gabby Williams is The Standard's Sportsperson of the Year",
-      "url": "https://sfstandard.com/section-415/2026/12/30/gabby-williams-bay-area-2026/"
+      "title": "No cover, no problem: 27 San Francisco bars to ring in the new year",
+      "url": "https://sfstandard.com/2026/12/30/new-years-eve-best-sf-bars/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 48 to 56. warmest: 3pm to 5pm",
-  "valid_until_epoch": 1798702739,
+  "text": "today stays cool: 49 to 56. warmest: 10pm to 12am",
+  "valid_until_epoch": 1798727137,
   "version": 1
 }
