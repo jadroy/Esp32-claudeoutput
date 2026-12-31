@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-30T22:25:37-08:00",
+  "generated_at": "2026-12-31T09:13:45-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "The SF Standard stories you couldn't stop reading in 2026",
-      "url": "https://sfstandard.com/2026/12/30/sf-standard-stories-couldn-t-stop-reading-2026/"
+      "title": "New money, old problems: How AI is reshaping SF commercial real estate",
+      "url": "https://sfstandard.com/2026/12/31/san-francisco-commercial-real-estate-ai-boom-year-in-review/"
     },
     {
       "source": "NPR",
-      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+      "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
     },
     {
       "source": "BBC",
-      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-      "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "No cover, no problem: 27 San Francisco bars to ring in the new year",
-      "url": "https://sfstandard.com/2026/12/30/new-years-eve-best-sf-bars/"
+      "title": "The 3 things the 49ers must do now to make a Super Bowl run",
+      "url": "https://sfstandard.com/2026/12/31/49ers-playoffs-no-1-seed-super-bowl/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 49 to 56. warmest: 10pm to 12am",
-  "valid_until_epoch": 1798727137,
+  "text": "today stays cool: 46 to 54. warmest: 11am to 4pm",
+  "valid_until_epoch": 1798766025,
   "version": 1
 }
