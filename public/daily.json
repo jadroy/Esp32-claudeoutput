@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2027-01-01T09:27:12-08:00",
+  "generated_at": "2027-01-01T15:40:33-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "5 most exciting restaurants and bars opening in San Francisco in January",
-      "url": "https://sfstandard.com/2027/01/01/new-sf-restaurants-bars-january/"
+      "title": "Mike Dunleavy said the quiet part out loud with Kristaps Porzingis: 'Left us high and dry'",
+      "url": "https://sfstandard.com/2027/01/01/dunleavy-porzingis-warriors-high-and-dry/"
     },
     {
       "source": "NPR",
-      "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center"
+      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
     },
     {
       "source": "BBC",
-      "title": "Energy bills rise for millions as price cap jumps by 26%",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "San Francisco's biggest stories of 2026 - plus our 2027 predictions",
-      "url": "https://sfstandard.com/pacific-standard-time/2027/01/01/san-francisco-biggest-stories-2026-plus-2027-predictions/"
+      "title": "Driving to Tahoe this weekend? Saturday is your best bet",
+      "url": "https://sfstandard.com/2027/01/01/tahoe-weekend-storm-break-road-conditions/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 46 to 54. warmest: 12pm to 5pm",
-  "valid_until_epoch": 1798853232,
+  "text": "today stays cool: 46 to 51. warmest: 3pm to 6pm",
+  "valid_until_epoch": 1798875633,
   "version": 1
 }
