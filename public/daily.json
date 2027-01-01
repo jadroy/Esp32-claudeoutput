@@ -1,6 +1,6 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-31T15:37:56-08:00",
+  "generated_at": "2026-12-31T22:57:35-08:00",
   "headlines": [
     {
       "source": "SF Standard",
@@ -9,8 +9,8 @@
     },
     {
       "source": "NPR",
-      "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
     },
     {
       "source": "BBC",
@@ -26,7 +26,7 @@
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 47 to 55. warmest: 3pm to 5pm",
-  "valid_until_epoch": 1798789076,
+  "text": "today stays cool: 47 to 55. warmest: 10pm to 12am",
+  "valid_until_epoch": 1798815455,
   "version": 1
 }
