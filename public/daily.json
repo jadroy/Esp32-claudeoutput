@@ -1,32 +1,32 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2026-12-31T22:57:35-08:00",
+  "generated_at": "2027-01-01T09:27:12-08:00",
   "headlines": [
     {
       "source": "SF Standard",
-      "title": "ICE releases USF nursing professor after 3 months in custody",
-      "url": "https://sfstandard.com/2026/12/31/ice-releases-usf-nursing-professor-ann-lawani/"
+      "title": "5 most exciting restaurants and bars opening in San Francisco in January",
+      "url": "https://sfstandard.com/2027/01/01/new-sf-restaurants-bars-january/"
     },
     {
       "source": "NPR",
-      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+      "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center"
     },
     {
       "source": "BBC",
-      "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss"
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
-      "title": "Bay Area rings in 2027 under flood watch as more rain arrives",
-      "url": "https://sfstandard.com/2026/12/31/bay-area-rings-2027-flood-watch-as-rain-arrives/"
+      "title": "San Francisco's biggest stories of 2026 - plus our 2027 predictions",
+      "url": "https://sfstandard.com/pacific-standard-time/2027/01/01/san-francisco-biggest-stories-2026-plus-2027-predictions/"
     }
   ],
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 47 to 55. warmest: 10pm to 12am",
-  "valid_until_epoch": 1798815455,
+  "text": "today stays cool: 46 to 54. warmest: 12pm to 5pm",
+  "valid_until_epoch": 1798853232,
   "version": 1
 }
