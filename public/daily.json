@@ -1,6 +1,6 @@
 {
   "attribution": "Weather data by Open-Meteo.com",
-  "generated_at": "2027-01-01T15:40:33-08:00",
+  "generated_at": "2027-01-01T22:22:13-08:00",
   "headlines": [
     {
       "source": "SF Standard",
@@ -9,13 +9,13 @@
     },
     {
       "source": "NPR",
-      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
+      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
     },
     {
       "source": "BBC",
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "SF Standard",
@@ -26,7 +26,7 @@
   "location": "Ingleside",
   "news_attribution": "Headlines from SF Standard, NPR and BBC",
   "source": "weather",
-  "text": "today stays cool: 46 to 51. warmest: 3pm to 6pm",
-  "valid_until_epoch": 1798875633,
+  "text": "today stays cool: 46 to 52. warmest: 10pm to 12am",
+  "valid_until_epoch": 1798899733,
   "version": 1
 }
